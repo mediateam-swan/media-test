@@ -1,0 +1,21 @@
+{
+  "name": "8cm-video-template",
+  "version": "1.0.0",
+  "description": "사단법인 8체질의학회 유튜브 영상 템플릿",
+  "scripts": {
+    "start":      "npx remotion studio",
+    "render":     "npx remotion render MainVideo out/video.mp4 --codec=h264",
+    "render:low": "npx remotion render MainVideo out/video-preview.mp4 --codec=h264 --jpeg-quality=40 --scale=0.5"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react":        "^18.0.0",
+    "react-dom":    "^18.0.0",
+    "remotion":     "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react":     "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "typescript":       "^5.0.0"
+  }
+}
