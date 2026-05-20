@@ -35,7 +35,7 @@ export const OutroScene: React.FC = () => {
 
   return (
     <AbsoluteFill style={{opacity: masterOpacity}}>
-      <Audio src={staticFile('long-way.mp3')} />
+      <Audio src={staticFile('long-way.wav')} />
 
       {/* Background — 화이트 */}
       <AbsoluteFill style={{backgroundColor: WHITE}} />
