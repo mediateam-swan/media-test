@@ -4,7 +4,7 @@ const episode: EpisodeConfig = {
   number:        2,
   title:         '질병은 왜 발생하는가',
   subtitle:      '과불균형의 원리와 맞춤형 섭생법',
-  narrationFile: 'narration.wav',
+  narrationFile: 'narration.mp3',
   contentEndSec: 195,   // 9 + 186
 
   // durationSec 합계 = 186
